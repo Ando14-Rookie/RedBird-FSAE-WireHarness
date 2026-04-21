@@ -1,0 +1,547 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Properties>
+ <Property name="Object identification" id="2000" index="0" type="7">52/14/1/0</Property>
+ <Property name="Last editor: ID" id="3010" index="0" type="7"/>
+ <Property name="Last editor: Name" id="3011" index="0" type="7"/>
+ <Property name="Last editor: Phone" id="3012" index="0" type="7"/>
+ <Property name="Last editor: E-mail" id="3013" index="0" type="7"/>
+ <Property name="Project structure: Functional assignment" id="10001" index="0" type="7"/>
+ <Property name="Project structure: Function designation" id="10002" index="0" type="7"/>
+ <Property name="Project structure: Installation site" id="10003" index="0" type="7"/>
+ <Property name="Project structure: Location designation" id="10004" index="0" type="7"/>
+ <Property name="Project structure: Higher-level function number" id="10005" index="0" type="7"/>
+ <Property name="Project structure: Document type" id="10006" index="0" type="7"/>
+ <Property name="Project structure: User-defined structure" id="10007" index="0" type="7"/>
+ <Property name="Project name (full)" id="10009" index="0" type="7">G:\Eplan\Ando&apos;s Projects\Wire-Harness-Gen5_RedBird.elk</Property>
+ <Property name="Project path" id="10010" index="0" type="7">G:\Eplan\Ando&apos;s Projects</Property>
+ <Property name="Project description" id="10011" index="0" type="15">de_DE@### PROJECT DESCRIPTION ###;en_US@### PROJECT DESCRIPTION ###;es_ES@### PROJECT DESCRIPTION ###;fr_FR@### PROJECT DESCRIPTION ###;nl_NL@### PROJECT DESCRIPTION ###;sv_SE@### PROJECT DESCRIPTION ###;da_DK@### PROJECT DESCRIPTION ###;ru_RU@### PROJECT DESCRIPTION ###;zh_CN@### PROJECT DESCRIPTION ###;pl_PL@### PROJECT DESCRIPTION ###;pt_BR@### PROJECT DESCRIPTION ###;cs_CZ@### PROJECT DESCRIPTION ###;it_IT@### PROJECT DESCRIPTION ###;hu_HU@### PROJECT DESCRIPTION ###;pt_PT@### PROJECT DESCRIPTION ###;ko_KR@### PROJECT DESCRIPTION ###;ja_JP@### PROJECT DESCRIPTION ###;tr_TR@### PROJE AÇIKLAMASI ###;ro_RO@### PROJECT DESCRIPTION ###;zh_TW@### PROJECT DESCRIPTION ###;</Property>
+ <Property name="Use page name in DT" id="10012" index="0" type="1">0</Property>
+ <Property name="Job number" id="10013" index="0" type="7">### JOB NUMBER ###</Property>
+ <Property name="Commission" id="10014" index="0" type="15">de_DE@### COMMISSIONING ###;en_US@### COMMISSIONING ###;es_ES@### COMMISSIONING ###;fr_FR@### COMMISSIONING ###;nl_NL@### COMMISSIONING ###;sv_SE@### COMMISSIONING ###;da_DK@### COMMISSIONING ###;ru_RU@### COMMISSIONING ###;zh_CN@### COMMISSIONING ###;pl_PL@### COMMISSIONING ###;pt_BR@### COMMISSIONING ###;cs_CZ@### COMMISSIONING ###;it_IT@### COMMISSIONING ###;hu_HU@### COMMISSIONING ###;pt_PT@### COMMISSIONING ###;ko_KR@### COMMISSIONING ###;ja_JP@### COMMISSIONING ###;tr_TR@### İŞLETİME ALMA ###;ro_RO@### COMMISSIONING ###;zh_TW@### 委託 ###;</Property>
+ <Property name="Company name" id="10015" index="0" type="7">### COMPANY NAME ###</Property>
+ <Property name="Company address 1" id="10016" index="0" type="7">### COMPANY ADDRESS 1 ###</Property>
+ <Property name="Company address 2" id="10017" index="0" type="7">### COMPANY ADDRESS 2 ###</Property>
+ <Property name="Separator for structures" id="10018" index="0" type="7">16&#9;==&#9;.&#9;=&#9;.&#9;++&#9;.&#9;+&#9;.&#9;&#9;&#9;&amp;&#9;&#9;#&#9;#&#9;-&#9;-</Property>
+ <Property name="Nested device tags" id="10019" index="0" type="7">16&#9;0&#9;1&#9;1&#9;1&#9;1&#9;0&#9;1&#9;0&#9;0&#9;0&#9;0&#9;0&#9;0&#9;0&#9;0&#9;0</Property>
+ <Property name="Creator" id="10020" index="0" type="7">Ando</Property>
+ <Property name="Creation date" id="10021" index="0" type="14">1776646503</Property>
+ <Property name="Last editor: Sign-in name" id="10022" index="0" type="7">Ando</Property>
+ <Property name="Modification date" id="10023" index="0" type="14">1776646568</Property>
+ <Property name="Last translation: Date" id="10024" index="0" type="14">1748274831</Property>
+ <Property name="Responsible for project" id="10025" index="0" type="7">### RESPONSIBLE FOR PROJECT ###</Property>
+ <Property name="Date" id="10027" index="0" type="14">1776646588</Property>
+ <Property name="Project start" id="10028" index="0" type="14">1776646508</Property>
+ <Property name="Superior structure formats" id="10029" index="0" type="7">4&#9;0&#9;0&#9;0&#9;0</Property>
+ <Property name="Make" id="10030" index="0" type="15">de_DE@### MAKE ###;en_US@### MAKE ###;es_ES@### MAKE ###;fr_FR@### MAKE ###;nl_NL@### MAKE ###;sv_SE@### MAKE ###;da_DK@### MAKE ###;ru_RU@### MAKE ###;zh_CN@### MAKE ###;pl_PL@### MAKE ###;pt_BR@### MAKE ###;cs_CZ@### MAKE ###;it_IT@### MAKE ###;hu_HU@### MAKE ###;pt_PT@### MAKE ###;ko_KR@### MAKE ###;ja_JP@### MAKE ###;tr_TR@### MARKA ###;ro_RO@### MAKE ###;zh_TW@### MAKE ###;</Property>
+ <Property name="Project: Type" id="10031" index="0" type="15">de_DE@### PROJECT: TYPE ###;en_US@### PROJECT: TYPE ###;es_ES@### PROJECT: TYPE ###;fr_FR@### PROJECT: TYPE ###;nl_NL@### PROJECT: TYPE ###;sv_SE@### PROJECT: TYPE ###;da_DK@### PROJECT: TYPE ###;ru_RU@### PROJECT: TYPE ###;zh_CN@### PROJECT: TYPE ###;pl_PL@### PROJECT: TYPE ###;pt_BR@### PROJECT: TYPE ###;cs_CZ@### PROJECT: TYPE ###;it_IT@### PROJECT: TYPE ###;hu_HU@### PROJECT: TYPE ###;pt_PT@### PROJECT: TYPE ###;ko_KR@### PROJECT: TYPE ###;ja_JP@### PROJECT: TYPE ###;tr_TR@### PROJE: TİP ###;ro_RO@### PROJECT: TYPE ###;zh_TW@### PROJECT: TYPE ###;</Property>
+ <Property name="Place of installation" id="10032" index="0" type="15">de_DE@### PLACE OF INSTALLATION ###;en_US@### PLACE OF INSTALLATION ###;es_ES@### PLACE OF INSTALLATION ###;fr_FR@### PLACE OF INSTALLATION ###;nl_NL@### PLACE OF INSTALLATION ###;sv_SE@### PLACE OF INSTALLATION ###;da_DK@### PLACE OF INSTALLATION ###;ru_RU@### PLACE OF INSTALLATION ###;zh_CN@### PLACE OF INSTALLATION ###;pl_PL@### PLACE OF INSTALLATION ###;pt_BR@### PLACE OF INSTALLATION ###;cs_CZ@### PLACE OF INSTALLATION ###;it_IT@### PLACE OF INSTALLATION ###;hu_HU@### PLACE OF INSTALLATION ###;pt_PT@### PLACE OF INSTALLATION ###;ko_KR@### PLACE OF INSTALLATION ###;ja_JP@### PLACE OF INSTALLATION ###;tr_TR@### KURULUM YERİ ###;ro_RO@### PLACE OF INSTALLATION ###;zh_TW@### PLACE OF INSTALLATION ###;</Property>
+ <Property name="Part features" id="10033" index="0" type="15">de_DE@### PART FEATURES ###;en_US@### PART FEATURES ###;es_ES@### PART FEATURES ###;fr_FR@### PART FEATURES ###;nl_NL@### PART FEATURES ###;sv_SE@### PART FEATURES ###;da_DK@### PART FEATURES ###;ru_RU@### PART FEATURES ###;zh_CN@### PART FEATURES ###;pl_PL@### PART FEATURES ###;pt_BR@### PART FEATURES ###;cs_CZ@### PART FEATURES ###;it_IT@### PART FEATURES ###;hu_HU@### PART FEATURES ###;pt_PT@### PART FEATURES ###;ko_KR@### PART FEATURES ###;ja_JP@### PART FEATURES ###;tr_TR@### PARÇA ÖZELLİKLERİ ###;ro_RO@### PART FEATURES ###;zh_TW@### PART FEATURES ###;</Property>
+ <Property name="Environmental consideration" id="10034" index="0" type="15">de_DE@### ENVIRONMENTAL CONSIDERATION ###;en_US@### ENVIRONMENTAL CONSIDERATION ###;es_ES@### ENVIRONMENTAL CONSIDERATION ###;fr_FR@### ENVIRONMENTAL CONSIDERATION ###;nl_NL@### ENVIRONMENTAL CONSIDERATION ###;sv_SE@### ENVIRONMENTAL CONSIDERATION ###;da_DK@### ENVIRONMENTAL CONSIDERATION ###;ru_RU@### ENVIRONMENTAL CONSIDERATION ###;zh_CN@### ENVIRONMENTAL CONSIDERATION ###;pl_PL@### ENVIRONMENTAL CONSIDERATION ###;pt_BR@### ENVIRONMENTAL CONSIDERATION ###;cs_CZ@### ENVIRONMENTAL CONSIDERATION ###;it_IT@### ENVIRONMENTAL CONSIDERATION ###;hu_HU@### ENVIRONMENTAL CONSIDERATION ###;pt_PT@### ENVIRONMENTAL CONSIDERATION ###;ko_KR@### ENVIRONMENTAL CONSIDERATION ###;ja_JP@### ENVIRONMENTAL CONSIDERATION ###;tr_TR@### ÇEVREYLE İLGİLİ HUSUSLAR ###;ro_RO@### ENVIRONMENTAL CONSIDERATION ###;zh_TW@### ENVIRONMENTAL CONSIDERATION ###;</Property>
+ <Property name="Location" id="10035" index="0" type="15">de_DE@### LOCATION ###;en_US@### LOCATION ###;es_ES@### LOCATION ###;fr_FR@### LOCATION ###;nl_NL@### LOCATION ###;sv_SE@### LOCATION ###;da_DK@### LOCATION ###;ru_RU@### LOCATION ###;zh_CN@### LOCATION ###;pl_PL@### LOCATION ###;pt_BR@### LOCATION ###;cs_CZ@### LOCATION ###;it_IT@### LOCATION ###;hu_HU@### LOCATION ###;pt_PT@### LOCATION ###;ko_KR@### LOCATION ###;ja_JP@### LOCATION ###;tr_TR@### LOCATION ###;ro_RO@### LOCATION ###;zh_TW@### LOCATION ###;</Property>
+ <Property name="Regulation" id="10036" index="0" type="15">de_DE@### REGULATION ###;en_US@### REGULATION ###;es_ES@### REGULATION ###;fr_FR@### REGULATION ###;nl_NL@### REGULATION ###;sv_SE@### REGULATION ###;da_DK@### REGULATION ###;ru_RU@### REGULATION ###;zh_CN@### REGULATION ###;pl_PL@### REGULATION ###;pt_BR@### REGULATION ###;cs_CZ@### REGULATION ###;it_IT@### REGULATION ###;hu_HU@### REGULATION ###;pt_PT@### REGULATION ###;ko_KR@### REGULATION ###;ja_JP@### REGULATION ###;tr_TR@### YÖNETMELİK ###;ro_RO@### REGULATION ###;zh_TW@### REGULATION ###;</Property>
+ <Property name="Degree of protection" id="10037" index="0" type="15">de_DE@### DEGREE OF PROTECTION ###;en_US@### DEGREE OF PROTECTION ###;es_ES@### DEGREE OF PROTECTION ###;fr_FR@### DEGREE OF PROTECTION ###;nl_NL@### DEGREE OF PROTECTION ###;sv_SE@### DEGREE OF PROTECTION ###;da_DK@### DEGREE OF PROTECTION ###;ru_RU@### DEGREE OF PROTECTION ###;zh_CN@### DEGREE OF PROTECTION ###;pl_PL@### DEGREE OF PROTECTION ###;pt_BR@### DEGREE OF PROTECTION ###;cs_CZ@### DEGREE OF PROTECTION ###;it_IT@### DEGREE OF PROTECTION ###;hu_HU@### DEGREE OF PROTECTION ###;pt_PT@### DEGREE OF PROTECTION ###;ko_KR@### DEGREE OF PROTECTION ###;ja_JP@### DEGREE OF PROTECTION ###;tr_TR@### KORUMA SINIFI ###;ro_RO@### DEGREE OF PROTECTION ###;zh_TW@### DEGREE OF PROTECTION ###;</Property>
+ <Property name="Enclosures" id="10038" index="0" type="15">de_DE@### ENCLOSURES ###;en_US@### ENCLOSURES ###;es_ES@### ENCLOSURES ###;fr_FR@### ENCLOSURES ###;nl_NL@### ENCLOSURES ###;sv_SE@### ENCLOSURES ###;da_DK@### ENCLOSURES ###;ru_RU@### ENCLOSURES ###;zh_CN@### ENCLOSURES ###;pl_PL@### ENCLOSURES ###;pt_BR@### ENCLOSURES ###;cs_CZ@### ENCLOSURES ###;it_IT@### ENCLOSURES ###;hu_HU@### ENCLOSURES ###;pt_PT@### ENCLOSURES ###;ko_KR@### ENCLOSURES ###;ja_JP@### ENCLOSURES ###;tr_TR@### MUHAFAZALAR ###;ro_RO@### ENCLOSURES ###;zh_TW@### ENCLOSURES ###;</Property>
+ <Property name="Feed-in" id="10039" index="0" type="7">### POWER SUPPLY ###</Property>
+ <Property name="Input lead" id="10040" index="0" type="7">### INPUT LEAD ###</Property>
+ <Property name="Control voltage" id="10041" index="0" type="7">### CONTROL VOLTAGE ###</Property>
+ <Property name="Manufacturing date" id="10042" index="0" type="7">### MANUFACTURING DATE ###</Property>
+ <Property name="Eplan version of the last modification or update" id="10043" index="0" type="7">2026.0.3</Property>
+ <Property name="Eplan build number of the last modification or update" id="10044" index="0" type="7">25581</Property>
+ <Property name="Project path (full)" id="10045" index="0" type="7">G:\Eplan\Ando&apos;s Projects</Property>
+ <Property name="Creation time" id="10046" index="0" type="7">8:55 AM</Property>
+ <Property name="Modification time" id="10047" index="0" type="7">8:56 AM</Property>
+ <Property name="Last translation: Time" id="10048" index="0" type="7">11:53 PM</Property>
+ <Property name="Structure format for pages" id="10050" index="0" type="7">&lt;11012&gt;&lt;11013&gt;</Property>
+ <Property name="Structure format for interruption points" id="10051" index="0" type="7">&lt;20012&gt;&lt;20013&gt;&lt;20014&gt;&lt;20015&gt;</Property>
+ <Property name="Structure format for busbars" id="10053" index="0" type="7">&lt;20012&gt;&lt;20013&gt;&lt;20014&gt;&lt;20015&gt;&lt;20016&gt;&lt;20017&gt;&lt;20018&gt;&lt;20019&gt;</Property>
+ <Property name="Superior structure format for all devices" id="10054" index="0" type="7">&lt;20012&gt;&lt;20013&gt;&lt;20014&gt;&lt;20015&gt;&lt;20016&gt;&lt;20017&gt;&lt;20018&gt;&lt;20019&gt;</Property>
+ <Property name="Structure format for general devices" id="10055" index="0" type="7">&lt;20012&gt;&lt;20013&gt;&lt;20014&gt;&lt;20015&gt;&lt;20016&gt;&lt;20017&gt;&lt;20018&gt;&lt;20019&gt;</Property>
+ <Property name="Structure format for black boxes" id="10056" index="0" type="7">&lt;20012&gt;&lt;20013&gt;&lt;20014&gt;&lt;20015&gt;&lt;20016&gt;&lt;20017&gt;&lt;20018&gt;&lt;20019&gt;</Property>
+ <Property name="Structure format for PLC / bus technology" id="10057" index="0" type="7">&lt;20012&gt;&lt;20013&gt;&lt;20014&gt;&lt;20015&gt;&lt;20016&gt;&lt;20017&gt;&lt;20018&gt;&lt;20019&gt;</Property>
+ <Property name="Time of the day" id="10058" index="0" type="14">1776646588</Property>
+ <Property name="Structure format for terminal strips" id="10059" index="0" type="7">&lt;20012&gt;&lt;20013&gt;&lt;20014&gt;&lt;20015&gt;&lt;20016&gt;&lt;20017&gt;&lt;20018&gt;&lt;20019&gt;</Property>
+ <Property name="Structure format for plugs" id="10060" index="0" type="7">&lt;20012&gt;&lt;20013&gt;&lt;20014&gt;&lt;20015&gt;&lt;20016&gt;&lt;20017&gt;&lt;20018&gt;&lt;20019&gt;</Property>
+ <Property name="Structure format for cables" id="10061" index="0" type="7">&lt;20012&gt;&lt;20013&gt;&lt;20014&gt;&lt;20015&gt;&lt;20016&gt;&lt;20017&gt;&lt;20018&gt;&lt;20019&gt;</Property>
+ <Property name="Structure format for structure boxes" id="10062" index="0" type="7">&lt;20012&gt;&lt;20013&gt;&lt;20014&gt;&lt;20015&gt;&lt;20016&gt;&lt;20017&gt;&lt;20018&gt;&lt;20019&gt;</Property>
+ <Property name="Structure format for fluid devices" id="10063" index="0" type="7">&lt;20012&gt;&lt;20013&gt;&lt;20014&gt;&lt;20015&gt;&lt;20016&gt;&lt;20017&gt;&lt;20018&gt;&lt;20019&gt;</Property>
+ <Property name="Structure format for fluid connection splicer / line connector" id="10064" index="0" type="7">&lt;20012&gt;&lt;20013&gt;&lt;20014&gt;&lt;20015&gt;&lt;20016&gt;&lt;20017&gt;&lt;20018&gt;&lt;20019&gt;</Property>
+ <Property name="Number of frozen pages per page type" id="10065" index="1" type="4">0</Property>
+ <Property name="Number of frozen pages per page type" id="10065" index="2" type="4">0</Property>
+ <Property name="Number of frozen pages per page type" id="10065" index="3" type="4">0</Property>
+ <Property name="Number of frozen pages per page type" id="10065" index="4" type="4">0</Property>
+ <Property name="Number of frozen pages per page type" id="10065" index="5" type="4">0</Property>
+ <Property name="Number of frozen pages per page type" id="10065" index="6" type="4">0</Property>
+ <Property name="Number of frozen pages per page type" id="10065" index="7" type="4">0</Property>
+ <Property name="Number of frozen pages per page type" id="10065" index="8" type="4">0</Property>
+ <Property name="Number of frozen pages per page type" id="10065" index="9" type="4">0</Property>
+ <Property name="Number of frozen pages per page type" id="10065" index="10" type="4">0</Property>
+ <Property name="Number of frozen pages per page type" id="10065" index="11" type="4">0</Property>
+ <Property name="Number of frozen pages per page type" id="10065" index="12" type="4">0</Property>
+ <Property name="Number of frozen pages per page type" id="10065" index="13" type="4">0</Property>
+ <Property name="Number of frozen pages per page type" id="10065" index="14" type="4">0</Property>
+ <Property name="Number of frozen pages per page type" id="10065" index="15" type="4">0</Property>
+ <Property name="Number of frozen pages per page type" id="10065" index="16" type="4">0</Property>
+ <Property name="Number of frozen pages per page type" id="10065" index="17" type="4">2</Property>
+ <Property name="Number of frozen pages per page type" id="10065" index="18" type="4">0</Property>
+ <Property name="Number of frozen pages per page type" id="10065" index="19" type="4">0</Property>
+ <Property name="Number of frozen pages per page type" id="10065" index="20" type="4">0</Property>
+ <Property name="Number of frozen pages per page type" id="10065" index="21" type="4">0</Property>
+ <Property name="Number of frozen pages per page type" id="10065" index="22" type="4">0</Property>
+ <Property name="Number of frozen pages per page type" id="10065" index="23" type="4">0</Property>
+ <Property name="Number of frozen pages per page type" id="10065" index="24" type="4">0</Property>
+ <Property name="Number of frozen pages per page type" id="10065" index="25" type="4">0</Property>
+ <Property name="Number of frozen pages per page type" id="10065" index="26" type="4">0</Property>
+ <Property name="Number of frozen pages per page type" id="10065" index="27" type="4">0</Property>
+ <Property name="Number of frozen pages per page type" id="10065" index="28" type="4">0</Property>
+ <Property name="Number of frozen pages per page type" id="10065" index="29" type="4">0</Property>
+ <Property name="Number of frozen pages per page type" id="10065" index="30" type="4">0</Property>
+ <Property name="Number of frozen pages per page type" id="10065" index="31" type="4">0</Property>
+ <Property name="Number of frozen pages per page type" id="10065" index="32" type="4">0</Property>
+ <Property name="Number of frozen pages per page type" id="10065" index="33" type="4">0</Property>
+ <Property name="Number of frozen pages per page type" id="10065" index="34" type="4">0</Property>
+ <Property name="Number of frozen pages per page type" id="10065" index="35" type="4">0</Property>
+ <Property name="Number of frozen pages per page type" id="10065" index="36" type="4">0</Property>
+ <Property name="Number of frozen pages per page type" id="10065" index="37" type="4">0</Property>
+ <Property name="Number of frozen pages per page type" id="10065" index="38" type="4">0</Property>
+ <Property name="Number of frozen pages per page type" id="10065" index="39" type="4">0</Property>
+ <Property name="Number of frozen pages per page type" id="10065" index="40" type="4">0</Property>
+ <Property name="Number of frozen pages per page type" id="10065" index="41" type="4">0</Property>
+ <Property name="Number of frozen pages per page type" id="10065" index="42" type="4">0</Property>
+ <Property name="Number of frozen pages per page type" id="10065" index="43" type="4">0</Property>
+ <Property name="Number of frozen pages per page type" id="10065" index="44" type="4">0</Property>
+ <Property name="Number of frozen pages per page type" id="10065" index="45" type="4">0</Property>
+ <Property name="Number of frozen pages per page type" id="10065" index="46" type="4">0</Property>
+ <Property name="Number of frozen pages per page type" id="10065" index="47" type="4">0</Property>
+ <Property name="Number of frozen pages per page type" id="10065" index="48" type="4">0</Property>
+ <Property name="Number of frozen pages per page type" id="10065" index="49" type="4">0</Property>
+ <Property name="Number of frozen pages per page type" id="10065" index="50" type="4">0</Property>
+ <Property name="Number of frozen pages per page type" id="10065" index="51" type="4">0</Property>
+ <Property name="Number of frozen pages per page type" id="10065" index="52" type="4">0</Property>
+ <Property name="Number of frozen pages per page type" id="10065" index="53" type="4">0</Property>
+ <Property name="Number of frozen pages per page type" id="10065" index="54" type="4">0</Property>
+ <Property name="Number of frozen pages per page type" id="10065" index="55" type="4">0</Property>
+ <Property name="Number of frozen pages per page type" id="10065" index="56" type="4">0</Property>
+ <Property name="Number of frozen pages per page type" id="10065" index="57" type="4">0</Property>
+ <Property name="Number of frozen pages per page type" id="10065" index="58" type="4">0</Property>
+ <Property name="Number of frozen pages per page type" id="10065" index="59" type="4">0</Property>
+ <Property name="Number of frozen pages per page type" id="10065" index="60" type="4">0</Property>
+ <Property name="Number of frozen pages per page type" id="10065" index="61" type="4">0</Property>
+ <Property name="Number of frozen pages per page type" id="10065" index="62" type="4">0</Property>
+ <Property name="Number of frozen pages per page type" id="10065" index="63" type="4">0</Property>
+ <Property name="Project: Template" id="10069" index="0" type="7">NFPA_Inch_bas001.zw9</Property>
+ <Property name="Naming format for pages" id="10070" index="0" type="7">&lt;11012&gt;&lt;11013&gt;</Property>
+ <Property name="Naming format for interruption points" id="10071" index="0" type="7">&lt;20012&gt;&lt;20013&gt;&lt;20014&gt;&lt;20015&gt;</Property>
+ <Property name="Internal: Build" id="10072" index="0" type="7">25581</Property>
+ <Property name="Naming format for busbars" id="10073" index="0" type="7">&lt;20012&gt;&lt;20013&gt;&lt;20014&gt;&lt;20015&gt;&lt;20016&gt;&lt;20017&gt;&lt;20018&gt;&lt;20019&gt;</Property>
+ <Property name="Superior naming format for all devices" id="10074" index="0" type="7">&lt;20012&gt;&lt;20013&gt;&lt;20014&gt;&lt;20015&gt;&lt;20016&gt;&lt;20017&gt;&lt;20018&gt;&lt;20019&gt;</Property>
+ <Property name="Naming format for devices" id="10075" index="0" type="7">&lt;20012&gt;&lt;20013&gt;&lt;20014&gt;&lt;20015&gt;&lt;20016&gt;&lt;20017&gt;&lt;20018&gt;&lt;20019&gt;</Property>
+ <Property name="Naming format for black boxes" id="10076" index="0" type="7">&lt;20012&gt;&lt;20013&gt;&lt;20014&gt;&lt;20015&gt;&lt;20016&gt;&lt;20017&gt;&lt;20018&gt;&lt;20019&gt;</Property>
+ <Property name="Naming format for PLC / bus technology" id="10077" index="0" type="7">&lt;20012&gt;&lt;20013&gt;&lt;20014&gt;&lt;20015&gt;&lt;20016&gt;&lt;20017&gt;&lt;20018&gt;&lt;20019&gt;</Property>
+ <Property name="Naming format for terminal strips" id="10079" index="0" type="7">&lt;20012&gt;&lt;20013&gt;&lt;20014&gt;&lt;20015&gt;&lt;20016&gt;&lt;20017&gt;&lt;20018&gt;&lt;20019&gt;</Property>
+ <Property name="Naming format for plugs" id="10080" index="0" type="7">&lt;20012&gt;&lt;20013&gt;&lt;20014&gt;&lt;20015&gt;&lt;20016&gt;&lt;20017&gt;&lt;20018&gt;&lt;20019&gt;</Property>
+ <Property name="Naming format for cables" id="10081" index="0" type="7">&lt;20012&gt;&lt;20013&gt;&lt;20014&gt;&lt;20015&gt;&lt;20016&gt;&lt;20017&gt;&lt;20018&gt;&lt;20019&gt;</Property>
+ <Property name="Naming format for structure boxes" id="10082" index="0" type="7">&lt;20012&gt;&lt;20013&gt;&lt;20014&gt;&lt;20015&gt;&lt;20016&gt;&lt;20017&gt;&lt;20018&gt;&lt;20019&gt;</Property>
+ <Property name="Naming format for fluid devices" id="10083" index="0" type="7">&lt;20012&gt;&lt;20013&gt;&lt;20014&gt;&lt;20015&gt;&lt;20016&gt;&lt;20017&gt;&lt;20018&gt;&lt;20019&gt;</Property>
+ <Property name="Naming format for fluid connection splicer / line connector" id="10084" index="0" type="7">&lt;20012&gt;&lt;20013&gt;&lt;20014&gt;&lt;20015&gt;&lt;20016&gt;&lt;20017&gt;&lt;20018&gt;&lt;20019&gt;</Property>
+ <Property name="Structure format for mechanical devices" id="10085" index="0" type="7">&lt;20012&gt;&lt;20013&gt;&lt;20014&gt;&lt;20015&gt;&lt;20016&gt;&lt;20017&gt;&lt;20018&gt;&lt;20019&gt;</Property>
+ <Property name="Naming format for mechanical devices" id="10086" index="0" type="7">&lt;20012&gt;&lt;20013&gt;&lt;20014&gt;&lt;20015&gt;&lt;20016&gt;&lt;20017&gt;&lt;20018&gt;&lt;20019&gt;</Property>
+ <Property name="Internal: Highest used Eplan build number" id="10087" index="0" type="4">25581</Property>
+ <Property name="Internal: Highest used Eplan version" id="10088" index="0" type="7">2026.0.3.25581</Property>
+ <Property name="Sequence of the project structures in the page name" id="10089" index="0" type="7">&lt;10001&gt;&lt;10002&gt;&lt;10003&gt;&lt;10004&gt;&lt;10006&gt;&lt;10007&gt;&lt;10005&gt;</Property>
+ <Property name="Edit DT in individual fields" id="10090" index="0" type="1">0</Property>
+ <Property name="Sequence of individual DT properties" id="10091" index="0" type="7"/>
+ <Property name="Structure of tree structure in page tree" id="10092" index="0" type="7">3&#9;11017&#9;0&#9;0</Property>
+ <Property name="Show descriptive identifiers in page tree" id="10093" index="0" type="1">0</Property>
+ <Property name="Structure of the tree structure in the device navigators" id="10094" index="0" type="7">3&#9;20012&#9;0&#9;0&#9;20013&#9;0&#9;1&#9;20014&#9;0&#9;0&#9;20015&#9;0&#9;0</Property>
+ <Property name="Show descriptive identifiers in device navigators" id="10095" index="0" type="1">0</Property>
+ <Property name="Highest revision index (change tracking)" id="10098" index="0" type="7"/>
+ <Property name="Customer: Short name" id="10100" index="0" type="7">### CUST. SHORT NAME ###</Property>
+ <Property name="Customer: Title" id="10101" index="0" type="7">### CUST. TITLE ###</Property>
+ <Property name="Customer: Name 1" id="10102" index="0" type="7">### CUST. NAME 1 ###</Property>
+ <Property name="Customer: Name 2" id="10103" index="0" type="7">### CUST. NAME 2 ###</Property>
+ <Property name="Customer: Name 3" id="10104" index="0" type="7">### CUST. NAME 3 ###</Property>
+ <Property name="Customer: Street" id="10105" index="0" type="7">### CUST. STREET ###</Property>
+ <Property name="Customer: P.O. box" id="10106" index="0" type="7">### CUST. P.O. BOX ###</Property>
+ <Property name="Customer: Zip code (City)" id="10107" index="0" type="7">### CUST. ZIP CODE (CITY) ###</Property>
+ <Property name="Customer: City" id="10108" index="0" type="7">### CUST. CITY ###</Property>
+ <Property name="Customer: Country" id="10109" index="0" type="7">### CUST. COUNTRY ###</Property>
+ <Property name="Customer: Phone" id="10110" index="0" type="7">### CUST. PHONE ###</Property>
+ <Property name="Customer: Fax" id="10111" index="0" type="7">### CUST. FAX ###</Property>
+ <Property name="Customer: E-mail" id="10112" index="0" type="7">### CUST. E-MAIL ###</Property>
+ <Property name="Customer: Zip code (P.O. box)" id="10113" index="0" type="7">### CUST. ZIP CODE (P.O. BOX) ###</Property>
+ <Property name="Customer: State / Region" id="10114" index="0" type="7">### CUST. STATE / REGION ###</Property>
+ <Property name="Customer: Full name" id="10115" index="0" type="7">### CUST. FULL NAME ###</Property>
+ <Property name="Customer: Customer number" id="10116" index="0" type="7">### CUST. CUSTOMER NUMBER ###</Property>
+ <Property name="Customer: Description" id="10117" index="0" type="15">de_DE@### CUST. DESCRIPTION ###;en_US@### CUST. DESCRIPTION ###;es_ES@### CUST. DESCRIPTION ###;fr_FR@### CUST. DESCRIPTION ###;nl_NL@### CUST. DESCRIPTION ###;sv_SE@### CUST. DESCRIPTION ###;da_DK@### CUST. DESCRIPTION ###;ru_RU@### CUST. DESCRIPTION ###;zh_CN@### CUST. DESCRIPTION ###;pl_PL@### CUST. DESCRIPTION ###;pt_BR@### CUST. DESCRIPTION ###;cs_CZ@### CUST. DESCRIPTION ###;it_IT@### CUST. DESCRIPTION ###;hu_HU@### CUST. DESCRIPTION ###;pt_PT@### CUST. DESCRIPTION ###;ko_KR@### CUST. DESCRIPTION ###;ja_JP@### CUST. DESCRIPTION ###;tr_TR@### MÜŞT. AÇIKLAMA ###;ro_RO@### CUST. DESCRIPTION ###;zh_TW@### CUST. DESCRIPTION ###;</Property>
+ <Property name="Internal: Messages duration" id="10121" index="1" type="7">15/0;22/0;30/0;24/0;10/0;35/0;12/0;29/0;8/0;16/0;11/0;37/0;26/0;25/0;5/0;33/0;23/0;1/0;28/0</Property>
+ <Property name="Internal: Messages duration" id="10121" index="2" type="7">9/0;10/0;12/0;3/0;15/0;5/0;13/0;6/0;14/0;8/0;4/0;1/0</Property>
+ <Property name="Internal: Messages duration" id="10121" index="3" type="7">25/0;24/0;23/0;22/0;18/0;6/0;9/0;8/0;3/0;14/0;11/0;5/0;13/0;12/0</Property>
+ <Property name="Internal: Messages duration" id="10121" index="4" type="7">31/0;107/0;7/0;16/0;83/0;72/0;21/0;88/0;85/0;28/0;94/0;90/0;25/0;29/0;20/0;10/0;9/0;89/0;71/0;5/0;13/0</Property>
+ <Property name="Internal: Messages duration" id="10121" index="5" type="7">68/0;51/0;50/0;40/0;76/0;54/0;65/0;17/0;67/0;23/0;81/0;89/0;85/0;79/0;1/0;56/0;21/0;55/0;27/0;20/0;60/0;82/0;64/0;61/0;14/0;88/0;80/0;58/0;19/0;16/0;75/0;39/0;22/0;18/0;57/0;49/0;48/0;47/0;46/0;25/0;24/0;13/0;62/0;37/0;28/0;15/0</Property>
+ <Property name="Internal: Messages duration" id="10121" index="7" type="7">15/0;8/0;25/0;18/0;13/0;4/0;29/0;32/0;2/0;19/0;30/0;14/0;1/0;33/0;21/0;20/0;5/0;9/0;22/0;6/0</Property>
+ <Property name="Internal: Messages duration" id="10121" index="10" type="7">2/0;1/0</Property>
+ <Property name="Internal: Messages duration" id="10121" index="11" type="7">6/0;1/0;8/0;7/0;5/0</Property>
+ <Property name="Internal: Messages duration" id="10121" index="15" type="7">4/0;2/0</Property>
+ <Property name="Internal: Messages duration" id="10121" index="16" type="7">1/0</Property>
+ <Property name="Internal: Messages duration" id="10121" index="17" type="7">4/0;7/0;10/0;1/0;5/0;2/0;6/0</Property>
+ <Property name="Internal: Messages duration" id="10121" index="22" type="7">60/14;17/0;3/0;4/0;2/0;18/0;19/0</Property>
+ <Property name="End customer: Short name" id="10130" index="0" type="7">### END CUST. SHORT NAME ###</Property>
+ <Property name="End customer: Title" id="10131" index="0" type="7">### END CUST. TITLE ###</Property>
+ <Property name="End customer: Name 1" id="10132" index="0" type="7">### END CUST. NAME 1 ###</Property>
+ <Property name="End customer: Name 2" id="10133" index="0" type="7">### END CUST. NAME 2 ###</Property>
+ <Property name="End customer: Name 3" id="10134" index="0" type="7">### END CUST. NAME 3 ###</Property>
+ <Property name="End customer: Street" id="10135" index="0" type="7">### END CUST. STREET ###</Property>
+ <Property name="End customer: P.O. box" id="10136" index="0" type="7">### END CUST. P.O. BOX ###</Property>
+ <Property name="End customer: Zip code (City)" id="10137" index="0" type="7">### END CUST. ZIP CODE (CITY) ###</Property>
+ <Property name="End customer: City" id="10138" index="0" type="7">### END CUST. CITY ###</Property>
+ <Property name="End customer: Country" id="10139" index="0" type="7">### END CUST. COUNTRY ###</Property>
+ <Property name="End customer: Phone" id="10140" index="0" type="7">### END CUST. PHONE ###</Property>
+ <Property name="End customer: Fax" id="10141" index="0" type="7">### END CUST. FAX ###</Property>
+ <Property name="End customer: E-mail" id="10142" index="0" type="7">### END CUST. E-MAIL ###</Property>
+ <Property name="End customer: Zip code (P.O. box)" id="10143" index="0" type="7">### END CUST. ZIP CODE (P.O. BOX) ###</Property>
+ <Property name="End customer: State / Region" id="10144" index="0" type="7">### END CUST. STATE / REGION ###</Property>
+ <Property name="End customer: Full name" id="10145" index="0" type="7">### END CUST. FULL NAME ###</Property>
+ <Property name="End customer: Customer number" id="10146" index="0" type="7">### END CUST. CUSTOMER NUMBER ###</Property>
+ <Property name="End customer: Description" id="10147" index="0" type="15">de_DE@### END CUST. DESCRIPTION ###;en_US@### END CUST. DESCRIPTION ###;es_ES@### END CUST. DESCRIPTION ###;fr_FR@### ENCLOSURES ###;nl_NL@### END CUST. DESCRIPTION ###;sv_SE@### END CUST. DESCRIPTION ###;da_DK@### END CUST. DESCRIPTION ###;ru_RU@### END CUST. DESCRIPTION ###;zh_CN@### END CUST. DESCRIPTION ###;pl_PL@### END CUST. DESCRIPTION ###;pt_BR@### END CUST. DESCRIPTION ###;cs_CZ@### END CUST. DESCRIPTION ###;it_IT@### END CUST. DESCRIPTION ###;hu_HU@### END CUST. DESCRIPTION ###;pt_PT@### END CUST. DESCRIPTION ###;ko_KR@### END CUST. DESCRIPTION ###;ja_JP@### END CUST. DESCRIPTION ###;tr_TR@### SON MÜŞT. AÇIKLAMA ###;ro_RO@### END CUST. DESCRIPTION ###;zh_TW@### END CUST. DESCRIPTION ###;</Property>
+ <Property name="Revision: Original project name" id="10149" index="0" type="7"/>
+ <Property name="Revision marker (from property comparison)" id="10152" index="0" type="7">### REVISION MARKER (FROM PROPERTY COMPARISON) ###</Property>
+ <Property name="Approved by" id="10160" index="0" type="7">### APPROVED BY ###</Property>
+ <Property name="Approved date" id="10161" index="0" type="14">1269298800</Property>
+ <Property name="Checked by" id="10162" index="0" type="7">### CHECKED BY ###</Property>
+ <Property name="Checked date" id="10163" index="0" type="14">1269298800</Property>
+ <Property name="Customer code" id="10180" index="0" type="7">### CUSTOMER CODE ###</Property>
+ <Property name="User" id="10181" index="0" type="7">### USER ###</Property>
+ <Property name="Workstation" id="10182" index="0" type="7">### WORKSTATION ###</Property>
+ <Property name="Unique project ID" id="10184" index="0" type="7">NFPA_Inch_bas001@1776646506</Property>
+ <Property name="License number of dongle" id="10185" index="0" type="7">EPLSNX89UH</Property>
+ <Property name="Number of pages per page type" id="10200" index="1" type="4">2</Property>
+ <Property name="Number of pages per page type" id="10200" index="2" type="4">2</Property>
+ <Property name="Number of pages per page type" id="10200" index="3" type="4">0</Property>
+ <Property name="Number of pages per page type" id="10200" index="4" type="4">0</Property>
+ <Property name="Number of pages per page type" id="10200" index="5" type="4">0</Property>
+ <Property name="Number of pages per page type" id="10200" index="6" type="4">0</Property>
+ <Property name="Number of pages per page type" id="10200" index="7" type="4">0</Property>
+ <Property name="Number of pages per page type" id="10200" index="8" type="4">0</Property>
+ <Property name="Number of pages per page type" id="10200" index="9" type="4">0</Property>
+ <Property name="Number of pages per page type" id="10200" index="10" type="4">0</Property>
+ <Property name="Number of pages per page type" id="10200" index="11" type="4">0</Property>
+ <Property name="Number of pages per page type" id="10200" index="12" type="4">0</Property>
+ <Property name="Number of pages per page type" id="10200" index="13" type="4">0</Property>
+ <Property name="Number of pages per page type" id="10200" index="14" type="4">2</Property>
+ <Property name="Number of pages per page type" id="10200" index="15" type="4">0</Property>
+ <Property name="Number of pages per page type" id="10200" index="16" type="4">0</Property>
+ <Property name="Number of pages per page type" id="10200" index="17" type="4">2</Property>
+ <Property name="Number of pages per page type" id="10200" index="18" type="4">0</Property>
+ <Property name="Number of pages per page type" id="10200" index="19" type="4">0</Property>
+ <Property name="Number of pages per page type" id="10200" index="20" type="4">0</Property>
+ <Property name="Number of pages per page type" id="10200" index="21" type="4">0</Property>
+ <Property name="Number of pages per page type" id="10200" index="22" type="4">0</Property>
+ <Property name="Number of pages per page type" id="10200" index="23" type="4">0</Property>
+ <Property name="Number of pages per page type" id="10200" index="24" type="4">0</Property>
+ <Property name="Number of pages per page type" id="10200" index="25" type="4">0</Property>
+ <Property name="Number of pages per page type" id="10200" index="26" type="4">0</Property>
+ <Property name="Number of pages per page type" id="10200" index="27" type="4">0</Property>
+ <Property name="Number of pages per page type" id="10200" index="28" type="4">0</Property>
+ <Property name="Number of pages per page type" id="10200" index="29" type="4">0</Property>
+ <Property name="Number of pages per page type" id="10200" index="30" type="4">0</Property>
+ <Property name="Number of pages per page type" id="10200" index="31" type="4">0</Property>
+ <Property name="Number of pages per page type" id="10200" index="32" type="4">0</Property>
+ <Property name="Number of pages per page type" id="10200" index="33" type="4">0</Property>
+ <Property name="Number of pages per page type" id="10200" index="34" type="4">0</Property>
+ <Property name="Number of pages per page type" id="10200" index="35" type="4">0</Property>
+ <Property name="Number of pages per page type" id="10200" index="36" type="4">0</Property>
+ <Property name="Number of pages per page type" id="10200" index="37" type="4">0</Property>
+ <Property name="Number of pages per page type" id="10200" index="38" type="4">0</Property>
+ <Property name="Number of pages per page type" id="10200" index="39" type="4">0</Property>
+ <Property name="Number of pages per page type" id="10200" index="40" type="4">0</Property>
+ <Property name="Number of pages per page type" id="10200" index="41" type="4">0</Property>
+ <Property name="Number of pages per page type" id="10200" index="42" type="4">0</Property>
+ <Property name="Number of pages per page type" id="10200" index="43" type="4">0</Property>
+ <Property name="Number of pages per page type" id="10200" index="44" type="4">0</Property>
+ <Property name="Number of pages per page type" id="10200" index="45" type="4">0</Property>
+ <Property name="Number of pages per page type" id="10200" index="46" type="4">0</Property>
+ <Property name="Number of pages per page type" id="10200" index="47" type="4">0</Property>
+ <Property name="Number of pages per page type" id="10200" index="48" type="4">0</Property>
+ <Property name="Number of pages per page type" id="10200" index="49" type="4">0</Property>
+ <Property name="Number of pages per page type" id="10200" index="50" type="4">0</Property>
+ <Property name="Number of pages per page type" id="10200" index="51" type="4">0</Property>
+ <Property name="Number of pages per page type" id="10200" index="52" type="4">0</Property>
+ <Property name="Number of pages per page type" id="10200" index="53" type="4">0</Property>
+ <Property name="Number of pages per page type" id="10200" index="54" type="4">0</Property>
+ <Property name="Number of pages per page type" id="10200" index="55" type="4">0</Property>
+ <Property name="Number of pages per page type" id="10200" index="56" type="4">0</Property>
+ <Property name="Number of pages per page type" id="10200" index="57" type="4">0</Property>
+ <Property name="Number of pages per page type" id="10200" index="58" type="4">0</Property>
+ <Property name="Number of pages per page type" id="10200" index="59" type="4">0</Property>
+ <Property name="Number of pages per page type" id="10200" index="60" type="4">0</Property>
+ <Property name="Number of pages per page type" id="10200" index="61" type="4">0</Property>
+ <Property name="Number of pages per page type" id="10200" index="62" type="4">0</Property>
+ <Property name="Number of pages per page type" id="10200" index="63" type="4">0</Property>
+ <Property name="Creator: Short name" id="10230" index="0" type="7">### CREAT. SHORT NAME ###</Property>
+ <Property name="Creator: Title" id="10231" index="0" type="7">### CREAT. TITLE ###</Property>
+ <Property name="Creator: Name 1" id="10232" index="0" type="7">### CREAT. NAME 1 ###</Property>
+ <Property name="Creator: Name 2" id="10233" index="0" type="7">### CREAT. NAME 2 ###</Property>
+ <Property name="Creator: Name 3" id="10234" index="0" type="7">### CREAT. NAME 3 ###</Property>
+ <Property name="Creator: Street" id="10235" index="0" type="7">### CREAT. STREET ###</Property>
+ <Property name="Creator: P.O. box" id="10236" index="0" type="7">### CREAT. P.O. BOX ###</Property>
+ <Property name="Creator: Zip code (City)" id="10237" index="0" type="7">### CREAT. ZIP CODE (CITY) ###</Property>
+ <Property name="Creator: City" id="10238" index="0" type="7">### CREAT. CITY ###</Property>
+ <Property name="Creator: Country" id="10239" index="0" type="7">### CREAT. COUNTRY ###</Property>
+ <Property name="Creator: Phone" id="10240" index="0" type="7">### CREAT. PHONE ###</Property>
+ <Property name="Creator: Fax" id="10241" index="0" type="7">### CREAT. FAX ###</Property>
+ <Property name="Creator: E-mail" id="10242" index="0" type="7">### CREAT. E-MAIL ###</Property>
+ <Property name="Creator: Zip code (P.O. box)" id="10243" index="0" type="7">### CREAT. ZIP CODE (P.O. BOX) ###</Property>
+ <Property name="Creator: State / Region" id="10244" index="0" type="7">### CREAT. STATE / REGION ###</Property>
+ <Property name="Creator: Full name" id="10245" index="0" type="7">### CREAT. FULL NAME ###</Property>
+ <Property name="Creator: Customer number" id="10246" index="0" type="7">### CREAT. CUSTOMER NUMBER ###</Property>
+ <Property name="Creator: Description" id="10247" index="0" type="15">de_DE@### CREAT. DESCRIPTION ###;en_US@### CREAT. DESCRIPTION ###;es_ES@### CREAT. DESCRIPTION ###;fr_FR@### CREAT. DESCRIPTION ###;nl_NL@### CREAT. DESCRIPTION ###;sv_SE@### CREAT. DESCRIPTION ###;da_DK@### CREAT. DESCRIPTION ###;ru_RU@### CREAT. DESCRIPTION ###;zh_CN@### CREAT. DESCRIPTION ###;pl_PL@### CREAT. DESCRIPTION ###;pt_BR@### CREAT. DESCRIPTION ###;cs_CZ@### CREAT. DESCRIPTION ###;it_IT@### CREAT. DESCRIPTION ###;hu_HU@### CREAT. DESCRIPTION ###;pt_PT@### CREAT. DESCRIPTION ###;ko_KR@### CREAT. DESCRIPTION ###;ja_JP@### CREAT. DESCRIPTION ###;tr_TR@### CREAT. AÇIKLAMA ###;ro_RO@### CREAT. DESCRIPTION ###;zh_TW@### 建立.說明 ###;</Property>
+ <Property name="Last modification date per page type" id="10250" index="1" type="14">1676984684</Property>
+ <Property name="Last modification date per page type" id="10250" index="2" type="14">1676984684</Property>
+ <Property name="Last modification date per page type" id="10250" index="3" type="14"/>
+ <Property name="Last modification date per page type" id="10250" index="4" type="14"/>
+ <Property name="Last modification date per page type" id="10250" index="5" type="14"/>
+ <Property name="Last modification date per page type" id="10250" index="6" type="14"/>
+ <Property name="Last modification date per page type" id="10250" index="7" type="14"/>
+ <Property name="Last modification date per page type" id="10250" index="8" type="14"/>
+ <Property name="Last modification date per page type" id="10250" index="9" type="14"/>
+ <Property name="Last modification date per page type" id="10250" index="10" type="14"/>
+ <Property name="Last modification date per page type" id="10250" index="11" type="14"/>
+ <Property name="Last modification date per page type" id="10250" index="12" type="14"/>
+ <Property name="Last modification date per page type" id="10250" index="13" type="14"/>
+ <Property name="Last modification date per page type" id="10250" index="14" type="14">1676985631</Property>
+ <Property name="Last modification date per page type" id="10250" index="15" type="14"/>
+ <Property name="Last modification date per page type" id="10250" index="16" type="14"/>
+ <Property name="Last modification date per page type" id="10250" index="17" type="14">1676984684</Property>
+ <Property name="Last modification date per page type" id="10250" index="18" type="14"/>
+ <Property name="Last modification date per page type" id="10250" index="19" type="14"/>
+ <Property name="Last modification date per page type" id="10250" index="20" type="14"/>
+ <Property name="Last modification date per page type" id="10250" index="21" type="14"/>
+ <Property name="Last modification date per page type" id="10250" index="22" type="14"/>
+ <Property name="Last modification date per page type" id="10250" index="23" type="14"/>
+ <Property name="Last modification date per page type" id="10250" index="24" type="14"/>
+ <Property name="Last modification date per page type" id="10250" index="25" type="14"/>
+ <Property name="Last modification date per page type" id="10250" index="26" type="14"/>
+ <Property name="Last modification date per page type" id="10250" index="27" type="14"/>
+ <Property name="Last modification date per page type" id="10250" index="28" type="14"/>
+ <Property name="Last modification date per page type" id="10250" index="29" type="14"/>
+ <Property name="Last modification date per page type" id="10250" index="30" type="14"/>
+ <Property name="Last modification date per page type" id="10250" index="31" type="14"/>
+ <Property name="Last modification date per page type" id="10250" index="32" type="14"/>
+ <Property name="Last modification date per page type" id="10250" index="33" type="14"/>
+ <Property name="Last modification date per page type" id="10250" index="34" type="14"/>
+ <Property name="Last modification date per page type" id="10250" index="35" type="14"/>
+ <Property name="Last modification date per page type" id="10250" index="36" type="14"/>
+ <Property name="Last modification date per page type" id="10250" index="37" type="14"/>
+ <Property name="Last modification date per page type" id="10250" index="38" type="14"/>
+ <Property name="Last modification date per page type" id="10250" index="39" type="14"/>
+ <Property name="Last modification date per page type" id="10250" index="40" type="14"/>
+ <Property name="Last modification date per page type" id="10250" index="41" type="14"/>
+ <Property name="Last modification date per page type" id="10250" index="42" type="14"/>
+ <Property name="Last modification date per page type" id="10250" index="43" type="14"/>
+ <Property name="Last modification date per page type" id="10250" index="44" type="14"/>
+ <Property name="Last modification date per page type" id="10250" index="45" type="14"/>
+ <Property name="Last modification date per page type" id="10250" index="46" type="14"/>
+ <Property name="Last modification date per page type" id="10250" index="47" type="14"/>
+ <Property name="Last modification date per page type" id="10250" index="48" type="14"/>
+ <Property name="Last modification date per page type" id="10250" index="49" type="14"/>
+ <Property name="Last modification date per page type" id="10250" index="50" type="14"/>
+ <Property name="Last modification date per page type" id="10250" index="51" type="14"/>
+ <Property name="Last modification date per page type" id="10250" index="52" type="14"/>
+ <Property name="Last modification date per page type" id="10250" index="53" type="14"/>
+ <Property name="Last modification date per page type" id="10250" index="54" type="14"/>
+ <Property name="Last modification date per page type" id="10250" index="55" type="14"/>
+ <Property name="Last modification date per page type" id="10250" index="56" type="14"/>
+ <Property name="Last modification date per page type" id="10250" index="57" type="14"/>
+ <Property name="Last modification date per page type" id="10250" index="58" type="14"/>
+ <Property name="Last modification date per page type" id="10250" index="59" type="14"/>
+ <Property name="Last modification date per page type" id="10250" index="60" type="14"/>
+ <Property name="Last modification date per page type" id="10250" index="61" type="14"/>
+ <Property name="Last modification date per page type" id="10250" index="62" type="14"/>
+ <Property name="Last modification date per page type" id="10250" index="63" type="14"/>
+ <Property name="Last modification time per page type" id="10251" index="1" type="7">9:04 PM</Property>
+ <Property name="Last modification time per page type" id="10251" index="2" type="7">9:04 PM</Property>
+ <Property name="Last modification time per page type" id="10251" index="3" type="7"/>
+ <Property name="Last modification time per page type" id="10251" index="4" type="7"/>
+ <Property name="Last modification time per page type" id="10251" index="5" type="7"/>
+ <Property name="Last modification time per page type" id="10251" index="6" type="7"/>
+ <Property name="Last modification time per page type" id="10251" index="7" type="7"/>
+ <Property name="Last modification time per page type" id="10251" index="8" type="7"/>
+ <Property name="Last modification time per page type" id="10251" index="9" type="7"/>
+ <Property name="Last modification time per page type" id="10251" index="10" type="7"/>
+ <Property name="Last modification time per page type" id="10251" index="11" type="7"/>
+ <Property name="Last modification time per page type" id="10251" index="12" type="7"/>
+ <Property name="Last modification time per page type" id="10251" index="13" type="7"/>
+ <Property name="Last modification time per page type" id="10251" index="14" type="7">9:20 PM</Property>
+ <Property name="Last modification time per page type" id="10251" index="15" type="7"/>
+ <Property name="Last modification time per page type" id="10251" index="16" type="7"/>
+ <Property name="Last modification time per page type" id="10251" index="17" type="7">9:04 PM</Property>
+ <Property name="Last modification time per page type" id="10251" index="18" type="7"/>
+ <Property name="Last modification time per page type" id="10251" index="19" type="7"/>
+ <Property name="Last modification time per page type" id="10251" index="20" type="7"/>
+ <Property name="Last modification time per page type" id="10251" index="21" type="7"/>
+ <Property name="Last modification time per page type" id="10251" index="22" type="7"/>
+ <Property name="Last modification time per page type" id="10251" index="23" type="7"/>
+ <Property name="Last modification time per page type" id="10251" index="24" type="7"/>
+ <Property name="Last modification time per page type" id="10251" index="25" type="7"/>
+ <Property name="Last modification time per page type" id="10251" index="26" type="7"/>
+ <Property name="Last modification time per page type" id="10251" index="27" type="7"/>
+ <Property name="Last modification time per page type" id="10251" index="28" type="7"/>
+ <Property name="Last modification time per page type" id="10251" index="29" type="7"/>
+ <Property name="Last modification time per page type" id="10251" index="30" type="7"/>
+ <Property name="Last modification time per page type" id="10251" index="31" type="7"/>
+ <Property name="Last modification time per page type" id="10251" index="32" type="7"/>
+ <Property name="Last modification time per page type" id="10251" index="33" type="7"/>
+ <Property name="Last modification time per page type" id="10251" index="34" type="7"/>
+ <Property name="Last modification time per page type" id="10251" index="35" type="7"/>
+ <Property name="Last modification time per page type" id="10251" index="36" type="7"/>
+ <Property name="Last modification time per page type" id="10251" index="37" type="7"/>
+ <Property name="Last modification time per page type" id="10251" index="38" type="7"/>
+ <Property name="Last modification time per page type" id="10251" index="39" type="7"/>
+ <Property name="Last modification time per page type" id="10251" index="40" type="7"/>
+ <Property name="Last modification time per page type" id="10251" index="41" type="7"/>
+ <Property name="Last modification time per page type" id="10251" index="42" type="7"/>
+ <Property name="Last modification time per page type" id="10251" index="43" type="7"/>
+ <Property name="Last modification time per page type" id="10251" index="44" type="7"/>
+ <Property name="Last modification time per page type" id="10251" index="45" type="7"/>
+ <Property name="Last modification time per page type" id="10251" index="46" type="7"/>
+ <Property name="Last modification time per page type" id="10251" index="47" type="7"/>
+ <Property name="Last modification time per page type" id="10251" index="48" type="7"/>
+ <Property name="Last modification time per page type" id="10251" index="49" type="7"/>
+ <Property name="Last modification time per page type" id="10251" index="50" type="7"/>
+ <Property name="Total no. of pages" id="10300" index="0" type="4">8</Property>
+ <Property name="Created pages" id="10301" index="0" type="4">4</Property>
+ <Property name="Generated report pages" id="10302" index="0" type="4">4</Property>
+ <Property name="Project status" id="10303" index="0" type="7">11&#9;1&#9;Terminals&#9;&#9;&#9;&#9;0&#9;0&#9;0&#9;2&#9;Plugs&#9;&#9;&#9;&#9;0&#9;0&#9;0&#9;3&#9;Cables&#9;&#9;&#9;&#9;0&#9;0&#9;0&#9;4&#9;PLC / bus&#9;&#9;&#9;&#9;0&#9;0&#9;0&#9;5&#9;Connections&#9;&#9;&#9;&#9;0&#9;0&#9;0&#9;7&#9;Devices&#9;&#9;&#9;&#9;0&#9;0&#9;0&#9;8&#9;Foreign languages&#9;&#9;&#9;&#9;0&#9;0&#9;0&#9;10&#9;Cross-references&#9;&#9;&#9;&#9;0&#9;0&#9;0&#9;11&#9;Interruption points&#9;&#9;&#9;&#9;0&#9;0&#9;0&#9;12&#9;2D panel layout&#9;&#9;&#9;&#9;0&#9;0&#9;0&#9;13&#9;Parts data&#9;&#9;&#9;&#9;0&#9;0&#9;0&#9;14&#9;Macro&#9;&#9;&#9;&#9;0&#9;0&#9;0&#9;15&#9;Reports&#9;&#9;&#9;&#9;0&#9;0&#9;0&#9;16&#9;Black boxes&#9;&#9;&#9;&#9;0&#9;0&#9;0&#9;17&#9;DT&#9;&#9;&#9;&#9;0&#9;0&#9;0&#9;18&#9;Data transfer EPLAN 5&#9;&#9;&#9;&#9;0&#9;0&#9;0&#9;19&#9;Data transfer EPLAN 21&#9;&#9;&#9;&#9;0&#9;0&#9;0&#9;20&#9;Project comparison&#9;&#9;&#9;&#9;0&#9;0&#9;0&#9;21&#9;Placeholder objects&#9;&#9;&#9;&#9;0&#9;0&#9;0&#9;22&#9;Other&#9;&#9;&#9;&#9;0&#9;0&#9;0&#9;24&#9;Fluid power&#9;&#9;&#9;&#9;0&#9;0&#9;0&#9;25&#9;Project settings&#9;&#9;&#9;&#9;0&#9;0&#9;0&#9;26&#9;3D mounting layout&#9;&#9;&#9;&#9;0&#9;0&#9;0&#9;27&#9;Topology&#9;&#9;&#9;&#9;0&#9;0&#9;0&#9;28&#9;Pre-planning&#9;&#9;&#9;&#9;0&#9;0&#9;0&#9;29&#9;Pre-planning depth&#9;&#9;&#9;&#9;0&#9;0&#9;0&#9;30&#9;Subprojects&#9;&#9;&#9;&#9;0&#9;0&#9;0&#9;32&#9;Drilling pattern&#9;&#9;&#9;&#9;0&#9;0&#9;0&#9;33&#9;Wire harness&#9;&#9;&#9;&#9;0&#9;0&#9;0&#9;501&#9;Part master data (project-dependent)&#9;&#9;&#9;&#9;0&#9;0&#9;0&#9;502&#9;Part master data&#9;&#9;&#9;&#9;0&#9;0&#9;0&#9;999&#9;External&#9;&#9;&#9;&#9;0&#9;0&#9;0</Property>
+ <Property name="Number of layout spaces" id="10304" index="0" type="4">0</Property>
+ <Property name="Internal: Page format name" id="10400" index="0" type="15">##_##@717/SchemeDataProject;</Property>
+ <Property name="Internal: Interruption point format name" id="10401" index="0" type="15">##_##@717/SchemeDataProject;</Property>
+ <Property name="Internal: Busbar format name" id="10403" index="0" type="15">##_##@717/SchemeDataProject;</Property>
+ <Property name="Internal: Standard device format name" id="10405" index="0" type="15">##_##@717/SchemeDataProject;</Property>
+ <Property name="Internal: Device box format name" id="10406" index="0" type="15">##_##@717/SchemeDataProject;</Property>
+ <Property name="Internal: PLC format name" id="10407" index="0" type="15">##_##@717/SchemeDataProject;</Property>
+ <Property name="Internal: Terminal strip format name" id="10409" index="0" type="15">##_##@717/SchemeDataProject;</Property>
+ <Property name="Internal: Plug format name" id="10410" index="0" type="15">##_##@717/SchemeDataProject;</Property>
+ <Property name="Internal: Cable format name" id="10411" index="0" type="15">##_##@717/SchemeDataProject;</Property>
+ <Property name="Internal: Fluid format name" id="10412" index="0" type="15">##_##@717/SchemeDataProject;</Property>
+ <Property name="Internal: Distributor format name" id="10413" index="0" type="15">##_##@717/SchemeDataProject;</Property>
+ <Property name="Internal: Mechanic format name" id="10414" index="0" type="15">##_##@717/SchemeDataProject;</Property>
+ <Property name="Internal: Page format description" id="10420" index="0" type="15">##_##@717/SchemeDataProject;</Property>
+ <Property name="Internal: Interruption point format description" id="10421" index="0" type="15">##_##@717/SchemeDataProject;</Property>
+ <Property name="Internal: Busbar format description" id="10423" index="0" type="15">##_##@717/SchemeDataProject;</Property>
+ <Property name="Internal: Standard device format description" id="10425" index="0" type="15">##_##@717/SchemeDataProject;</Property>
+ <Property name="Internal: Device box format description" id="10426" index="0" type="15">##_##@717/SchemeDataProject;</Property>
+ <Property name="Internal: PLC format description" id="10427" index="0" type="15">##_##@717/SchemeDataProject;</Property>
+ <Property name="Internal: Terminal strip format description" id="10429" index="0" type="15">##_##@717/SchemeDataProject;</Property>
+ <Property name="Internal: Plug format description" id="10430" index="0" type="15">##_##@717/SchemeDataProject;</Property>
+ <Property name="Internal: Cable format description" id="10431" index="0" type="15">##_##@717/SchemeDataProject;</Property>
+ <Property name="Internal: Fluid format description" id="10432" index="0" type="15">##_##@717/SchemeDataProject;</Property>
+ <Property name="Internal: Distributor format description" id="10433" index="0" type="15">##_##@717/SchemeDataProject;</Property>
+ <Property name="Internal: Mechanic format description" id="10434" index="0" type="15">##_##@717/SchemeDataProject;</Property>
+ <Property name="Start page name with document type" id="10450" index="0" type="1">0</Property>
+ <Property name="Source language" id="10500" index="0" type="4">25</Property>
+ <Property name="Data backup: Method" id="10514" index="0" type="4">-1</Property>
+ <Property name="Internal: Use defined working sections" id="10530" index="0" type="1">0</Property>
+ <Property name="Type of project" id="10902" index="0" type="4">1</Property>
+ <Property name="Internal: Number of repair processes of the project object" id="10904" index="0" type="4">0</Property>
+ <Property name="Revision marker format (change tracking)" id="19031" index="0" type="7">### REVISION MARKER FORMAT (CHANGE TRACKING) ###</Property>
+ <Property name="User supplementary field 1" id="40001" index="0" type="15" identname="EPLAN.Project.UserSupplementaryField1" category="1" displaytype="9000"/>
+ <Property name="User supplementary field 2" id="40002" index="0" type="15" identname="EPLAN.Project.UserSupplementaryField2" category="1" displaytype="9000"/>
+ <Property name="User supplementary field 3" id="40003" index="0" type="15" identname="EPLAN.Project.UserSupplementaryField3" category="1" displaytype="9000"/>
+ <Property name="User supplementary field 4" id="40004" index="0" type="15" identname="EPLAN.Project.UserSupplementaryField4" category="1" displaytype="9000"/>
+ <Property name="User supplementary field 5" id="40005" index="0" type="15" identname="EPLAN.Project.UserSupplementaryField5" category="1" displaytype="9000"/>
+ <Property name="User supplementary field 6" id="40006" index="0" type="15" identname="EPLAN.Project.UserSupplementaryField6" category="1" displaytype="9000"/>
+ <Property name="User supplementary field 7" id="40007" index="0" type="15" identname="EPLAN.Project.UserSupplementaryField7" category="1" displaytype="9000"/>
+ <Property name="User supplementary field 8" id="40008" index="0" type="15" identname="EPLAN.Project.UserSupplementaryField8" category="1" displaytype="9000"/>
+ <Property name="User supplementary field 9" id="40009" index="0" type="15" identname="EPLAN.Project.UserSupplementaryField9" category="1" displaytype="9000"/>
+ <Property name="User supplementary field 10" id="40010" index="0" type="15" identname="EPLAN.Project.UserSupplementaryField10" category="1" displaytype="9000"/>
+ <Property name="User supplementary field 11" id="40011" index="0" type="15" identname="EPLAN.Project.UserSupplementaryField11" category="1" displaytype="9000"/>
+ <Property name="User supplementary field 12" id="40012" index="0" type="15" identname="EPLAN.Project.UserSupplementaryField12" category="1" displaytype="9000"/>
+ <Property name="User supplementary field 13" id="40013" index="0" type="15" identname="EPLAN.Project.UserSupplementaryField13" category="1" displaytype="9000"/>
+ <Property name="User supplementary field 14" id="40014" index="0" type="15" identname="EPLAN.Project.UserSupplementaryField14" category="1" displaytype="9000"/>
+ <Property name="User supplementary field 15" id="40015" index="0" type="15" identname="EPLAN.Project.UserSupplementaryField15" category="1" displaytype="9000"/>
+ <Property name="User supplementary field 16" id="40016" index="0" type="15" identname="EPLAN.Project.UserSupplementaryField16" category="1" displaytype="9000"/>
+ <Property name="User supplementary field 17" id="40017" index="0" type="15" identname="EPLAN.Project.UserSupplementaryField17" category="1" displaytype="9000"/>
+ <Property name="User supplementary field 18" id="40018" index="0" type="15" identname="EPLAN.Project.UserSupplementaryField18" category="1" displaytype="9000"/>
+ <Property name="User supplementary field 19" id="40019" index="0" type="15" identname="EPLAN.Project.UserSupplementaryField19" category="1" displaytype="9000"/>
+ <Property name="User supplementary field 20" id="40020" index="0" type="15" identname="EPLAN.Project.UserSupplementaryField20" category="1" displaytype="9000"/>
+ <Property name="User supplementary field 21" id="40021" index="0" type="15" identname="EPLAN.Project.UserSupplementaryField21" category="1" displaytype="9000"/>
+ <Property name="User supplementary field 22" id="40022" index="0" type="15" identname="EPLAN.Project.UserSupplementaryField22" category="1" displaytype="9000"/>
+ <Property name="User supplementary field 23" id="40023" index="0" type="15" identname="EPLAN.Project.UserSupplementaryField23" category="1" displaytype="9000"/>
+ <Property name="User supplementary field 24" id="40024" index="0" type="15" identname="EPLAN.Project.UserSupplementaryField24" category="1" displaytype="9000"/>
+ <Property name="User supplementary field 25" id="40025" index="0" type="15" identname="EPLAN.Project.UserSupplementaryField25" category="1" displaytype="9000"/>
+ <Property name="User supplementary field 26" id="40026" index="0" type="15" identname="EPLAN.Project.UserSupplementaryField26" category="1" displaytype="9000"/>
+ <Property name="User supplementary field 27" id="40027" index="0" type="15" identname="EPLAN.Project.UserSupplementaryField27" category="1" displaytype="9000"/>
+ <Property name="User supplementary field 28" id="40028" index="0" type="15" identname="EPLAN.Project.UserSupplementaryField28" category="1" displaytype="9000"/>
+ <Property name="User supplementary field 29" id="40029" index="0" type="15" identname="EPLAN.Project.UserSupplementaryField29" category="1" displaytype="9000"/>
+ <Property name="User supplementary field 30" id="40030" index="0" type="15" identname="EPLAN.Project.UserSupplementaryField30" category="1" displaytype="9000"/>
+ <Property name="User supplementary field 31" id="40031" index="0" type="15" identname="EPLAN.Project.UserSupplementaryField31" category="1" displaytype="9000"/>
+ <Property name="User supplementary field 32" id="40032" index="0" type="15" identname="EPLAN.Project.UserSupplementaryField32" category="1" displaytype="9000"/>
+ <Property name="User supplementary field 33" id="40033" index="0" type="15" identname="EPLAN.Project.UserSupplementaryField33" category="1" displaytype="9000"/>
+ <Property name="User supplementary field 34" id="40034" index="0" type="15" identname="EPLAN.Project.UserSupplementaryField34" category="1" displaytype="9000"/>
+ <Property name="User supplementary field 35" id="40035" index="0" type="15" identname="EPLAN.Project.UserSupplementaryField35" category="1" displaytype="9000"/>
+ <Property name="User supplementary field 36" id="40036" index="0" type="15" identname="EPLAN.Project.UserSupplementaryField36" category="1" displaytype="9000"/>
+ <Property name="User supplementary field 37" id="40037" index="0" type="15" identname="EPLAN.Project.UserSupplementaryField37" category="1" displaytype="9000"/>
+ <Property name="User supplementary field 38" id="40038" index="0" type="15" identname="EPLAN.Project.UserSupplementaryField38" category="1" displaytype="9000"/>
+ <Property name="User supplementary field 39" id="40039" index="0" type="15" identname="EPLAN.Project.UserSupplementaryField39" category="1" displaytype="9000"/>
+ <Property name="User supplementary field 40" id="40040" index="0" type="15" identname="EPLAN.Project.UserSupplementaryField40" category="1" displaytype="9000"/>
+ <Property name="User supplementary field 41" id="40041" index="0" type="15" identname="EPLAN.Project.UserSupplementaryField41" category="1" displaytype="9000"/>
+ <Property name="User supplementary field 42" id="40042" index="0" type="15" identname="EPLAN.Project.UserSupplementaryField42" category="1" displaytype="9000"/>
+ <Property name="User supplementary field 43" id="40043" index="0" type="15" identname="EPLAN.Project.UserSupplementaryField43" category="1" displaytype="9000"/>
+ <Property name="User supplementary field 44" id="40044" index="0" type="15" identname="EPLAN.Project.UserSupplementaryField44" category="1" displaytype="9000"/>
+ <Property name="User supplementary field 45" id="40045" index="0" type="15" identname="EPLAN.Project.UserSupplementaryField45" category="1" displaytype="9000"/>
+ <Property name="User supplementary field 46" id="40046" index="0" type="15" identname="EPLAN.Project.UserSupplementaryField46" category="1" displaytype="9000"/>
+ <Property name="User supplementary field 47" id="40047" index="0" type="15" identname="EPLAN.Project.UserSupplementaryField47" category="1" displaytype="9000"/>
+ <Property name="User supplementary field 48" id="40048" index="0" type="15" identname="EPLAN.Project.UserSupplementaryField48" category="1" displaytype="9000"/>
+ <Property name="User supplementary field 49" id="40049" index="0" type="15" identname="EPLAN.Project.UserSupplementaryField49" category="1" displaytype="9000"/>
+ <Property name="User supplementary field 50" id="40050" index="0" type="15" identname="EPLAN.Project.UserSupplementaryField50" category="1" displaytype="9000"/>
+ <Property name="User supplementary field 51" id="40051" index="0" type="15" identname="EPLAN.Project.UserSupplementaryField51" category="1" displaytype="9000"/>
+ <Property name="User supplementary field 52" id="40052" index="0" type="15" identname="EPLAN.Project.UserSupplementaryField52" category="1" displaytype="9000"/>
+ <Property name="User supplementary field 53" id="40053" index="0" type="15" identname="EPLAN.Project.UserSupplementaryField53" category="1" displaytype="9000"/>
+ <Property name="User supplementary field 54" id="40054" index="0" type="15" identname="EPLAN.Project.UserSupplementaryField54" category="1" displaytype="9000"/>
+ <Property name="User supplementary field 55" id="40055" index="0" type="15" identname="EPLAN.Project.UserSupplementaryField55" category="1" displaytype="9000"/>
+ <Property name="User supplementary field 56" id="40056" index="0" type="15" identname="EPLAN.Project.UserSupplementaryField56" category="1" displaytype="9000"/>
+ <Property name="User supplementary field 57" id="40057" index="0" type="15" identname="EPLAN.Project.UserSupplementaryField57" category="1" displaytype="9000"/>
+ <Property name="User supplementary field 58" id="40058" index="0" type="15" identname="EPLAN.Project.UserSupplementaryField58" category="1" displaytype="9000"/>
+ <Property name="User supplementary field 59" id="40059" index="0" type="15" identname="EPLAN.Project.UserSupplementaryField59" category="1" displaytype="9000"/>
+ <Property name="User supplementary field 60" id="40060" index="0" type="15" identname="EPLAN.Project.UserSupplementaryField60" category="1" displaytype="9000"/>
+ <Property name="User supplementary field 61" id="40061" index="0" type="15" identname="EPLAN.Project.UserSupplementaryField61" category="1" displaytype="9000"/>
+ <Property name="User supplementary field 62" id="40062" index="0" type="15" identname="EPLAN.Project.UserSupplementaryField62" category="1" displaytype="9000"/>
+ <Property name="User supplementary field 63" id="40063" index="0" type="15" identname="EPLAN.Project.UserSupplementaryField63" category="1" displaytype="9000"/>
+ <Property name="User supplementary field 64" id="40064" index="0" type="15" identname="EPLAN.Project.UserSupplementaryField64" category="1" displaytype="9000"/>
+ <Property name="User supplementary field 65" id="40065" index="0" type="15" identname="EPLAN.Project.UserSupplementaryField65" category="1" displaytype="9000"/>
+ <Property name="User supplementary field 66" id="40066" index="0" type="15" identname="EPLAN.Project.UserSupplementaryField66" category="1" displaytype="9000"/>
+ <Property name="User supplementary field 67" id="40067" index="0" type="15" identname="EPLAN.Project.UserSupplementaryField67" category="1" displaytype="9000"/>
+ <Property name="User supplementary field 68" id="40068" index="0" type="15" identname="EPLAN.Project.UserSupplementaryField68" category="1" displaytype="9000"/>
+ <Property name="User supplementary field 69" id="40069" index="0" type="15" identname="EPLAN.Project.UserSupplementaryField69" category="1" displaytype="9000"/>
+ <Property name="User supplementary field 70" id="40070" index="0" type="15" identname="EPLAN.Project.UserSupplementaryField70" category="1" displaytype="9000"/>
+ <Property name="User supplementary field 71" id="40071" index="0" type="15" identname="EPLAN.Project.UserSupplementaryField71" category="1" displaytype="9000"/>
+ <Property name="User supplementary field 72" id="40072" index="0" type="15" identname="EPLAN.Project.UserSupplementaryField72" category="1" displaytype="9000"/>
+ <Property name="User supplementary field 73" id="40073" index="0" type="15" identname="EPLAN.Project.UserSupplementaryField73" category="1" displaytype="9000"/>
+ <Property name="User supplementary field 74" id="40074" index="0" type="15" identname="EPLAN.Project.UserSupplementaryField74" category="1" displaytype="9000"/>
+ <Property name="User supplementary field 75" id="40075" index="0" type="15" identname="EPLAN.Project.UserSupplementaryField75" category="1" displaytype="9000"/>
+ <Property name="User supplementary field 76" id="40076" index="0" type="15" identname="EPLAN.Project.UserSupplementaryField76" category="1" displaytype="9000"/>
+ <Property name="User supplementary field 77" id="40077" index="0" type="15" identname="EPLAN.Project.UserSupplementaryField77" category="1" displaytype="9000"/>
+ <Property name="User supplementary field 78" id="40078" index="0" type="15" identname="EPLAN.Project.UserSupplementaryField78" category="1" displaytype="9000"/>
+ <Property name="User supplementary field 79" id="40079" index="0" type="15" identname="EPLAN.Project.UserSupplementaryField79" category="1" displaytype="9000"/>
+ <Property name="User supplementary field 80" id="40080" index="0" type="15" identname="EPLAN.Project.UserSupplementaryField80" category="1" displaytype="9000"/>
+ <Property name="User supplementary field 81" id="40081" index="0" type="15" identname="EPLAN.Project.UserSupplementaryField81" category="1" displaytype="9000"/>
+ <Property name="User supplementary field 82" id="40082" index="0" type="15" identname="EPLAN.Project.UserSupplementaryField82" category="1" displaytype="9000"/>
+ <Property name="User supplementary field 83" id="40083" index="0" type="15" identname="EPLAN.Project.UserSupplementaryField83" category="1" displaytype="9000"/>
+ <Property name="User supplementary field 84" id="40084" index="0" type="15" identname="EPLAN.Project.UserSupplementaryField84" category="1" displaytype="9000"/>
+ <Property name="User supplementary field 85" id="40085" index="0" type="15" identname="EPLAN.Project.UserSupplementaryField85" category="1" displaytype="9000"/>
+ <Property name="User supplementary field 86" id="40086" index="0" type="15" identname="EPLAN.Project.UserSupplementaryField86" category="1" displaytype="9000"/>
+ <Property name="User supplementary field 87" id="40087" index="0" type="15" identname="EPLAN.Project.UserSupplementaryField87" category="1" displaytype="9000"/>
+ <Property name="User supplementary field 88" id="40088" index="0" type="15" identname="EPLAN.Project.UserSupplementaryField88" category="1" displaytype="9000"/>
+ <Property name="User supplementary field 89" id="40089" index="0" type="15" identname="EPLAN.Project.UserSupplementaryField89" category="1" displaytype="9000"/>
+ <Property name="User supplementary field 90" id="40090" index="0" type="15" identname="EPLAN.Project.UserSupplementaryField90" category="1" displaytype="9000"/>
+ <Property name="User supplementary field 91" id="40091" index="0" type="15" identname="EPLAN.Project.UserSupplementaryField91" category="1" displaytype="9000"/>
+ <Property name="User supplementary field 92" id="40092" index="0" type="15" identname="EPLAN.Project.UserSupplementaryField92" category="1" displaytype="9000"/>
+ <Property name="User supplementary field 93" id="40093" index="0" type="15" identname="EPLAN.Project.UserSupplementaryField93" category="1" displaytype="9000"/>
+ <Property name="User supplementary field 94" id="40094" index="0" type="15" identname="EPLAN.Project.UserSupplementaryField94" category="1" displaytype="9000"/>
+ <Property name="User supplementary field 95" id="40095" index="0" type="15" identname="EPLAN.Project.UserSupplementaryField95" category="1" displaytype="9000"/>
+ <Property name="User supplementary field 96" id="40096" index="0" type="15" identname="EPLAN.Project.UserSupplementaryField96" category="1" displaytype="9000"/>
+ <Property name="User supplementary field 97" id="40097" index="0" type="15" identname="EPLAN.Project.UserSupplementaryField97" category="1" displaytype="9000"/>
+ <Property name="User supplementary field 98" id="40098" index="0" type="15" identname="EPLAN.Project.UserSupplementaryField98" category="1" displaytype="9000"/>
+ <Property name="User supplementary field 99" id="40099" index="0" type="15" identname="EPLAN.Project.UserSupplementaryField99" category="1" displaytype="9000"/>
+ <Property name="User supplementary field 100" id="40100" index="0" type="15" identname="EPLAN.Project.UserSupplementaryField100" category="1" displaytype="9000"/>
+</Properties>
